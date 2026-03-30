@@ -1,0 +1,5 @@
+[
+  {"id": "a1", "userId": "u1", "balance": 1000.0},
+  {"id": "a2", "userId": "u2", "balance": 500.0},
+  {"id": "a3", "userId": "u4", "balance": 100.0}
+]

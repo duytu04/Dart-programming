@@ -1,0 +1,9 @@
+.dart_tool/
+.packages
+.pub/
+build/
+report.json
+.idea/
+*.iml
+.metadata
+pubspec.lock
